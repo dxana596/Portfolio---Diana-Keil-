@@ -1119,7 +1119,7 @@ function createGallery(cfg, ci, sec){
       v.crossOrigin = "anonymous";
       v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = true; v.preload = "auto";
       v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); v.setAttribute("webkit-playsinline", "");
-      v.style.cssText = "position:fixed;left:0;top:0;width:180px;height:320px;opacity:.01;pointer-events:none;z-index:-1";   // nicht winzig/ganz durchsichtig – sonst liefert das iPhone keine neuen Bilder
+      v.style.cssText = "position:fixed;left:-179px;top:0;width:180px;height:320px;opacity:.01;pointer-events:none;z-index:-1";   // normal groß, aber bis auf 1 Pixel links aus dem Bild geschoben – sonst sieht man bei mehreren Videos einen grauen Kasten; ganz weg darf es nicht sein, sonst liefert das iPhone keine neuen Bilder
       v.src = m.src;
       document.body.appendChild(v);
       // 3) erst wenn das Video wirklich läuft, vom Standbild aufs Video umschalten
